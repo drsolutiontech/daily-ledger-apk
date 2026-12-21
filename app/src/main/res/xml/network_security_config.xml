@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Cleartext HTTP is permitted because this build lets the user type a local
+    development address such as http://192.168.1.100:8000/ at runtime, and a
+    PC Wi-Fi address can change. Prefer HTTPS for a public production site.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">The Daily Ledger</string>
+    <string name="offline_title">No internet connection</string>
+    <string name="offline_message">Check your connection and try again. The latest stories will appear as soon as you are back online.</string>
+    <string name="retry">Try again</string>
+    <string name="change_server_address">Change server address</string>
+    <string name="server_setup_title">Enter server address</string>
+    <string name="server_setup_message">Enter the address where The Daily Ledger is running. On a physical phone, use the Wi-Fi IP address of the PC.</string>
+    <string name="server_url_hint">http://192.168.1.100:8000/</string>
+    <string name="save_and_open">Save and open</string>
+    <string name="invalid_server_url">Please enter a valid server address.</string>
+    <string name="server_setup_tips">On your PC, run:\nphp artisan serve --host=0.0.0.0 --port=8000\n\nPhysical phone example:\nhttp://192.168.1.100:8000/\n\nAndroid emulator example:\nhttp://10.0.2.2:8000/\n\nProduction example:\nhttps://www.yourdomain.com/\n\nNote: 127.0.0.1 on a physical phone means the phone itself, not your PC. Your PC and phone must be on the same Wi-Fi network for a local address to work.</string>
+</resources>

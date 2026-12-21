@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Simple newspaper glyph for the launcher icon (white page on brand green). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Page -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M28,26 L80,26 L80,84 L28,84 Z" />
+
+    <!-- Fold shadow -->
+    <path
+        android:fillColor="#DCE8D4"
+        android:pathData="M28,26 L80,26 L28,84 Z" />
+
+    <!-- Headline + text lines -->
+    <path
+        android:strokeColor="#4C8E40"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M38,42 L70,42" />
+    <path
+        android:strokeColor="#4C8E40"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M38,56 L70,56" />
+    <path
+        android:strokeColor="#4C8E40"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M38,68 L58,68" />
+</vector>
